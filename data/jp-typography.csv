@@ -1,0 +1,21 @@
+Name,Category,HeadingFont,BodyFont,Keywords,BestFor,FontStack,Notes
+OS標準スタック,ゴシック基本,ヒラギノ角ゴ,ヒラギノ角ゴ／游ゴシック,os standard no webfont fast native,業務アプリ 社内ツール 読み込み速度優先,"'Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic UI','Yu Gothic',Meiryo,'Noto Sans JP',sans-serif",Webフォントを使わずOS標準で揃える。MacとWinで字面が変わる前提で太さは700のみ共通指定にする
+Noto Sans JP標準,ゴシック基本,Noto Sans JP,Noto Sans JP,webfont noto standard cross platform,コーポレートサイト サービスLP 汎用Web,"'Noto Sans JP',sans-serif",ウェイトは400/500/700を使う。900は見出し専用。欧文はNoto Sansと字面が近いので混植しやすい
+BIZ UD業務,ゴシックUD,BIZ UDGothic,BIZ UDGothic,ud universal design business clarity,業務アプリ 管理画面 公共 医療,"'BIZ UDGothic','BIZ UDPGothic','Noto Sans JP',sans-serif",モリサワのUD書体。濁点や画数の多い漢字が潰れにくく小サイズで強い。400/700のみ
+読み物ゴシック,ゴシック読み物,Zen Kaku Gothic New,Zen Kaku Gothic New,article reading editorial calm,メディア ブログ 読み物,"'Zen Kaku Gothic New','Noto Sans JP',sans-serif",本文の可読性寄り。行間1.8以上とセットで使う
+読み物ミンチョウ,ミンチョウ読み物,Shippori Mincho,Noto Sans JP,mincho article literature editorial,小説 読み物特化 メディアの特集,"見出し 'Shippori Mincho',serif / 本文 'Noto Sans JP',sans-serif",見出しと引用は明朝、UI操作部品はゴシックに戻す。明朝でボタン文字は作らない
+伝統・高級,ミンチョウ高級,Zen Old Mincho,Zen Kaku Gothic New,traditional luxury ryokan japanese premium,旅館 和食 高級ブランド 文化施設,"'Zen Old Mincho',serif",明朝見出し＋字間0.1em。余白を広く取り要素数を減らす前提の組み合わせ
+ECポップ,丸ゴシック,M PLUS Rounded 1c,M PLUS Rounded 1c,rounded friendly ec pop casual,EC 子供向け カジュアルサービス,"'M PLUS Rounded 1c',sans-serif",丸ゴ。価格や数値の視認性は通常ゴシックより落ちるため金額表示は別書体も検討
+EC信頼,ゴシック多ウェイト,M PLUS 1p,M PLUS 1p,ec trust clean weights rich,EC 金融 申込フォーム,"'M PLUS 1p','Noto Sans JP',sans-serif",100〜900までウェイトが揃う数少ない日本語フォント。価格の太字強調に使いやすい
+若年カジュアル,丸ゴシック,Zen Maru Gothic,Zen Maru Gothic,maru cute young casual friendly,子供 ファミリー カジュアルアプリ,"'Zen Maru Gothic',sans-serif",長文には使わない。見出しと短文専用
+技術・開発者,ゴシック＋等幅,Zen Kaku Gothic New,Zen Kaku Gothic New,tech developer code mono,開発者ツール 技術ブログ ドキュメント,"'Zen Kaku Gothic New',sans-serif + 'IBM Plex Mono',monospace（英数字）",コードと英数字は等幅欧文フォントに逃がす。和文フォントの等幅数字は桁揃えに弱い
+金融・数字多用,ゴシック数字,Noto Sans JP,Noto Sans JP,finance numbers tabular table,金融 家計簿 集計ダッシュボード,"'Noto Sans JP',sans-serif + font-variant-numeric: tabular-nums",数字は欧文フォント（Inter等）＋tabular-numsで桁を揃えるのが本命。和文フォント内数字はプロポーショナルのことがある
+医療・福祉,ゴシックUD,BIZ UDGothic,BIZ UDGothic,medical welfare large readable elderly,医療 保険 自治体 高齢者向け,"'BIZ UDGothic','Noto Sans JP',sans-serif",本文16px以上を前提に選ぶ。細字（300以下）は使わない
+レトロ,ミンチョウ表示,Kaisei Tokumin,Kaisei Tokumin,retro showa nostalgic display,レトロ喫茶 イベント 昭和風デザイン,"'Kaisei Tokumin',serif",ディスプレイ専用。本文・UIには使わない
+縦書き文学,ミンチョウ縦書き,Shippori Mincho,Shippori Mincho,vertical tategaki literature novel,小説 縦書き特集 和風LP,"writing-mode: vertical-rl; 'Shippori Mincho',serif",縦書きは本文ブロックだけに限定し、ナビゲーションとボタンは横書きのままにする
+多言語混植,混植,Inter＋Noto Sans JP,Noto Sans JP,multilingual mixed latin japanese global,グローバルサービス 英日併記,"'Inter','Noto Sans JP',sans-serif",欧文を先に書くと英字だけInterで描画される。欧文は和文より大きく見えるため見出しでは欧文側を0.92〜0.97倍に調整することがある
+自治体・公的,ゴシックUD,BIZ UDPGothic,BIZ UDPGothic,government public official ud,自治体 公的機関 手続き案内,"'BIZ UDPGothic','BIZ UDGothic',sans-serif",色覚への配慮とセット。装飾フォント・細字・斜体は使わない
+手書き風アクセント,手書き表示,Yomogi,Noto Sans JP,handwritten accent casual note,手書き風 見出しアクセント 子供向け,"'Yomogi',cursive（見出しのみ）",アクセント専用。多用すると読みにくさと安っぽさに直結する
+明朝高級ブランド,ミンチョウ表示,Zen Antique,Zen Kaku Gothic New,antique serif luxury brand display,ブランドサイト 高級ホテル ジュエリー,"'Zen Antique',serif",ディスプレイ明朝。写真主体のレイアウトと組み合わせ、文字情報量を絞る
+ダッシュボード密,混植,Inter＋Noto Sans JP,Noto Sans JP,dashboard dense data compact,分析ダッシュボード 業務SaaS,"'Inter','Noto Sans JP',sans-serif",密度を上げるのは欧文と数字側。和文の最小サイズは12pxを割らない
+ニュース・速報,ゴシック基本,Noto Sans JP,Noto Sans JP,news bold headline fast,ニュース メディア速報,"'Noto Sans JP',sans-serif",見出し700/900の使い分けで階層を作る。色より太さで優先度を出す日本語メディアの型

@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;width:400px;background:#f7f5f0;color:#26241f;padding:20px 16px;line-height:1.8}
+h1{font-size:22px;letter-spacing:.08em;font-feature-settings:'palt';font-weight:700;margin-bottom:4px}
+.sub{font-size:13px;color:#6b675d;margin-bottom:14px}
+.card{background:#fff;border-radius:12px;padding:18px 16px;margin-bottom:14px}
+p.body{font-size:15px;line-height:1.85;max-width:21em}
+.price{font-size:15px;margin-top:10px}
+label{display:block;font-size:13px;font-weight:600;margin:0 0 4px}
+input{width:100%;border:1px solid #c9c4b8;border-radius:8px;padding:10px;font-size:15px;margin-bottom:4px}
+.field{margin-bottom:14px}
+.hint{font-size:12px;color:#6b675d}
+.fielderror{font-size:13px;color:#b3261e;margin-top:4px}
+.flex{display:flex;gap:8px;align-items:flex-start}
+.flex .grow{flex:1}
+.zipbtn{white-space:nowrap;padding:10px 12px;border-radius:8px;border:1px solid #c9c4b8;background:#f7f5f0;font-size:13px}
+.btns{display:flex;gap:8px;margin-top:2px}
+button{flex:1;padding:13px;border-radius:8px;border:none;font-size:15px}
+.ok{background:#31572c;color:#fff;font-weight:700}.cancel{background:#eceae4}
+.note{font-size:12.5px;color:#6b675d;margin-top:12px;line-height:1.8}
+</style></head><body>
+<h1>ペット保険のお申し込み</h1>
+<div class="sub">2026年12月4日（金）時点のご案内です</div>
+<div class="card">
+<p class="body">大切な家族であるペットが、急な病気やケガで動物病院にかかることになったとき。治療費の心配をせずに、最適な治療を受けさせてあげたい。そんな飼い主さまの想いに応える保険です。</p>
+<p class="price">月々の保険料：1,480円〜（税込）／年払い 16,500円（税込）</p>
+</div>
+<div class="card">
+<div class="field"><label>お名前</label><input value="山田 太郎"></div>
+<div class="field"><label>フリガナ</label><input placeholder="ヤマダ タロウ"><div class="hint">全角カタカナでご入力ください</div></div>
+<div class="field"><label>郵便番号</label><div class="flex"><div class="grow"><input placeholder="123-4567"></div><button class="zipbtn">住所を自動入力</button></div></div>
+<div class="field"><label>ご住所</label><input placeholder="都道府県からご入力ください"><div class="fielderror">ご住所が未入力です。お手数ですが、都道府県からご入力をお願いします。</div></div>
+<div class="field"><label>電話番号</label><input placeholder="090-1234-5678"><div class="hint">ハイフンあり・なし、どちらでも構いません</div></div>
+<div class="field"><label>メールアドレス</label><input placeholder="example@mail.jp"></div>
+<div class="btns"><button class="ok">この内容で申し込む</button><button class="cancel">入力に戻る</button></div>
+<p class="note">お申し込み期限は2026年12月31日（木）までです。お支払いはクレジットカードのみとなります。</p>
+</div>
+</body></html>

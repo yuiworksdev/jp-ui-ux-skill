@@ -1,0 +1,22 @@
+Id,Category,Rule,Do,Dont,CssOrExample,Severity
+line-height-body,行間,本文の行間は1.7〜1.9,日本語本文は line-height 1.7〜1.9 を基準にする（漢字の画数密度が高いため）,欧文基準の1.5をそのまま使う,line-height: 1.8,High
+line-height-heading,行間,見出しの行間は1.3〜1.5,見出しは本文より詰めるが1.3を割らない,欧文見出しの1.1〜1.2を日本語に使う,line-height: 1.4,Medium
+chars-per-line,行長,1行は本文35〜45字（モバイル25〜35字）,本文コンテナに max-inline-size を設定する（目安 38em 前後）,画面幅いっぱいに本文を流す,max-inline-size: 38em,High
+letter-spacing-body,字間,本文の字間は原則0,本文はベタ組みを維持する,欧文の感覚で本文に letter-spacing を付ける,letter-spacing: 0,Medium
+letter-spacing-heading,字間,見出しの字間は0.04〜0.1em広げる,日本語見出しは詰めるのではなく少し空けると読みやすい,欧文見出し用に letter-spacing: -0.02em 以下を指定する,letter-spacing: .08em,High
+palt-heading,約物,見出しには約物詰め（palt）を入れる,括弧や句読点の余白を詰めて見出しの間延びを防ぐ,paltなしで長い見出しを表示する,font-feature-settings: 'palt',Medium
+kinsoku,禁則,禁則処理を有効にし break-all を本文に使わない,line-break: strict を既定にし、改行はブラウザの禁則処理に任せる,溢れ対策として word-break: break-all を本文に指定する（単語の途中で切れる）,line-break: strict; word-break: normal,High
+overflow-latin,禁則,長い英字・URLだけ例外処理する,overflow-wrap: anywhere はURL・メールアドレス・コード専用に限定する,コンテナ全体に一括指定する,overflow-wrap: anywhere（対象限定）,Medium
+zenkaku-hankaku,表記統一,数字・英字は半角、和文中の記号は全角に統一,"金額は 1,480円 の形に統一し、全角数字（１４８０）は使わない",全角数字と半角数字を同じ画面で混在させる,"1,480円 / 2026年12月4日",High
+date-format,表記統一,日付は「YYYY年M月D日（曜日）」で統一,同じ画面・同じ導線内では書式を1つに固定する,2026/12/04 と 2026年12月4日 を混在させる,2026年12月4日（金）,High
+range-mark,表記統一,範囲は波ダッシュ「〜」を使う,"数値範囲は 1,480円〜2,980円 と書く",半角チルダ ~ や全角チルダの混用,〜（U+301C 波ダッシュ）,Low
+font-size-min,サイズ,日本語の最小サイズは注釈でも12px、本文は14〜16px,欧文12px基準を日本語に持ち込まない（漢字は同じpxでも情報量が多く潰れる）,ラベルや注釈を10〜11pxにする,font-size: 14px（本文）,High
+weight-reality,ウェイト,太字は実在ウェイト（700）で作る,フォントが持つウェイトだけを使う。無い場合は書体を変える,300しかないフォントにブラウザの合成太字（faux bold）をかける,font-synthesis: none を検討,Medium
+ruby,ルビ,難読語にだけルビを振る,難読地名・人名・専門用語に <ruby> を使う。全読み仮名化はしない,全ての漢字にルビを振る（読みにくくなる）,<ruby>京子<rt>きょうこ</rt></ruby>,Low
+vertical-text,縦書き,縦書きは本文ブロック限定, writing-mode: vertical-rl は読み物ブロックだけ。数字2桁は縦中横（text-combine-upright）,UI部品・フォーム・表を縦書きにする,writing-mode: vertical-rl; text-combine-upright: all（2桁数字）,Medium
+justify,両端揃え,UI本文は左揃えを基本にする,両端揃え（justify）は長文記事だけ。使う場合は字間が均等に開くことを確認する,UIの短文に justify をかけて語間がバラバラになる,text-align: left（UI）/ justify（長文のみ）,Medium
+paragraph-space,段落,段落の区切りは字下げでなく余白で作る,Web UIでは段落頭の1字下げをせず、段落間マージンで区切る,紙の組版の1字下げをWeb UIに持ち込む,margin-block: 1em（段落間）,Low
+parentheses,約物,和文中の括弧は全角（）、英数字は半角(),文の言語に合わせて括弧の全半角を揃える,和文の中で半角括弧だけ浮く,（税込） / (tax incl.),Low
+ellipsis,省略,省略は三点リーダー「…」を使う,カード内タイトル等の省略は line-clamp＋… で統一する,ピリオド3つ ... や中黒の代用,line-clamp: 2,Low
+punctuation-space,約物,句読点の後にスペースを入れない,「。」や「、」の直後に空白を入れない（欧文の文後スペースの習慣を持ち込まない）,文末ごとに半角スペースを入れる,そのまま続ける,Low
+unit-style,表記統一,単位は金額・数量の直後に小さくせず同サイズで,「円」「個」「名」は本文と同サイズで書く。％は半角数字とセットで半角,単位だけ極小フォントにする,"1,480円 / 50%",Medium

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter','Noto Sans JP',sans-serif;width:400px;background:#f6f6f8;color:#222;padding:20px 16px;line-height:1.5}
+h1{font-size:24px;letter-spacing:-1.2px;font-weight:800;margin-bottom:6px}
+.sub{font-size:12px;color:#888;margin-bottom:14px}
+.err{background:#fdecec;color:#c00;font-size:12px;padding:8px 10px;border-radius:6px;margin-bottom:14px}
+.card{background:#fff;border-radius:12px;padding:16px;margin-bottom:14px}
+p.body{font-size:14px;line-height:1.5;word-break:break-all;line-break:anywhere}
+.price{font-size:14px;margin-top:10px}
+label{display:none}
+input{width:100%;border:1px solid #ccc;border-radius:8px;padding:10px;font-size:14px;margin-bottom:12px}
+.row{display:flex;gap:8px}.row input{flex:1}
+.btns{display:flex;gap:8px;margin-top:2px}
+button{flex:1;padding:12px;border-radius:8px;border:none;font-size:14px}
+.ok{background:#6c4ce0;color:#fff}.cancel{background:#e5e5e5}
+.note{font-size:12px;color:#888;margin-top:10px;line-height:1.5}
+</style></head><body>
+<h1>ペット保険のお申し込みフォーム</h1>
+<div class="sub">Pet Insurance Application - 2026/12/04</div>
+<div class="err">入力エラーがあります。確認してください。</div>
+<div class="card">
+<p class="body">大切な家族であるペットが、急な病気やケガで動物病院にかかることになったとき、治療費の心配をせずに最適な治療を受けさせてあげたい。そんな飼い主さまの想いに応える保険です、幅広い補償で安心をお届けします。</p>
+<p class="price">月々の保険料：￥１，４８０〜（税込）／ 年払いなら 16500 円</p>
+</div>
+<div class="card">
+<input placeholder="名前（例：山田太郎）">
+<div class="row"><input placeholder="郵便番号（3桁）"><input placeholder="（4桁）"></div>
+<input placeholder="住所">
+<div class="row"><input placeholder="電話（3桁）"><input placeholder="（4桁）"><input placeholder="（4桁）"></div>
+<input placeholder="メールアドレス">
+<div class="btns"><button class="ok">OK</button><button class="cancel">キャンセル</button></div>
+<p class="note">申込期限は 2026年12月31日 まで。お支払いはクレジットカードのみとなりますのでご注意下さい。</p>
+</div>
+</body></html>
